@@ -1,4 +1,8 @@
-Found this useful? **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/Flutter_listing_assets/blob/master/.github/DONATE.md#crypto)
+## ❤️ Did this make your day a little easier? :)
+
+If you enjoyed this project, you can buy me dinner. It would mean a lot to me!
+
+**[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [💛 Donate with crypto](https://github.com/DiMiTriFrog/Flutter_listing_assets/blob/master/.github/DONATE.md#crypto)
 
 ✨ **Únete a nuestra comunidad:**
 
